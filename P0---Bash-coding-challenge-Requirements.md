@@ -3,7 +3,7 @@
 ***
 
 ## Create a bash command line terminal 
-1. The flow of the program will be: 
+**The flow of the program will be:** 
 1. The user starts the bash script. 
 1. The script welcomes the user 
 1. The script presents the user with a menu that allows the user to choose between the options add, subtract, multiply, or divide. 
