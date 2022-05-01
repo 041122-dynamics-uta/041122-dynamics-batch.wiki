@@ -1,11 +1,10 @@
 # P1 - Store Application
 
-You are in charge of building a console-based Store Application.
+You will build a console-based Store Application. The products sold by your store are up to you; food, clothing, cars, toothbrushes, etc. The application will be built according to the requirements below.
 
 ## Presentation
 
 - you will be presenting on May 16th, 2022
-- you are expected to present at least the MVP requirements
 
 ## Technology Stack
 
@@ -34,7 +33,7 @@ The application is anchored around the objects: Customer, Product, Order, Store.
 - must be able to register
 - must be able to log in
 - must be able to view available store locations
-- must be able to view past purchases at a particular store.
+- must be able to view their own past purchases at a particular store.
 - must be able to purchase 1 or more products at one time
 - must be able to view current cart, then return to shopping
 - must be able to checkout (No transaction logic needed. Just assume they paid and record the order.)
@@ -55,9 +54,10 @@ The application is anchored around the objects: Customer, Product, Order, Store.
 
 ### store
 
-- customer must be able to view heir own sales by store location
 - must have details like Name, location, and inventory
 - must have a unique inventory from other stores
+- quantity of a product in inventory must decrease with each product ordered.
+- customer must be able to view their own purchases by store location
 - **stretch goal** - be able to manage product inventory (add, edit, delete any product)
 
 ## Architecture
@@ -67,3 +67,17 @@ The application is anchored around the objects: Customer, Product, Order, Store.
   + Domain (library - _classlib_ template)
   + Storage (library - _classlib_ template)
   + Testing (unit testing - _xunit_ template)
+
+## testing
+
+- implement an Xunit unit testing suite
+- 30% minimum in code coverage.
+- 
+
+## Logging
+
+- Logging is required on most actions, such as when a new user is created, an order is completed, etc.
+- You must log all actions to a .xml file. 
+- You must provide a method in the logging class that allows a customer to print the logs to the console.
+- The PrintLogs() method in your logging class should return a List<string> that is then printed to the console.  
+
