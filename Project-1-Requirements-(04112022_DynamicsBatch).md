@@ -19,14 +19,14 @@ You will build a console-based Store Application. The products sold by your stor
 - A customer should be able to select one store location from the list.
 - A customer should be able to view available products to purchase at that store.
 - A customer should be able to purchase >1 product at a time.
-- A customer should be able to view their past purchases. (Include date of purchase, Item ID, Item name, quantity, and total cost.)
-- A solution (.sln) containing 4 projects: Client(FE), Domain(Business Layer), Storage(Repository Layer), Testing.
-- Azure data cloud storage using a DB with ADO.NET should be implemented.
-- Runtime monitoring with logging to a .xml file should be implemented on every function.
+- A customer should be able to view their past purchases from a store. (Include date of purchase, Item ID, Item name, quantity, and total cost.)
+- A solution (.sln) containing 4 projects: Client(FE), Domain(Business Layer), Storage(Repository Layer), and Testing.
+- Azure data cloud storage a cloud Db) accessed with ADO.NET should be implemented.
+- Runtime monitoring with logging to a `.xml` file should be implemented on every method.
 
 ## Requirements
 
-The application is anchored around the objects: Customer, Product, Order, Store.
+**The application is anchored around the objects: Customer, Product, Order, Store.**
 
 ### Customer
 
