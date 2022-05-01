@@ -71,13 +71,12 @@ The application is anchored around the objects: Customer, Product, Order, Store.
 ## testing
 
 - implement an Xunit unit testing suite
-- 30% minimum in code coverage.
-- 
+- 30% minimum in code coverage. 
 
 ## Logging
 
 - Logging is required on most actions, such as when a new user is created, an order is completed, etc.
 - You must log all actions to a .xml file. 
 - You must provide a method in the logging class that allows a customer to print the logs to the console.
-- The PrintLogs() method in your logging class should return a List<string> that is then printed to the console.  
+- The PrintLogs() method in your logging class should return a `List<string>` that is then printed to the console.  
 
