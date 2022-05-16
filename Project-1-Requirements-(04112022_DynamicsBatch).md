@@ -83,18 +83,18 @@ You will build a console-based Store Application. The products sold by your stor
 ## Instructions for P1 presentation:
 
 - Order of demo:
-+ Register a customer
-+ See a list of stores
-+ Choose a store
-+ See a list of products of that store
-+ Add a few products to the cart.
-+ Delete a product from the cart.
-+ Log out.
-+ Log back in as the same user.
-+ See that users past orders at a store.
-+ Run your test suite.
-+ Display your 4 projects.
-+ Print out your logging file.
+  + Register a customer
+  + See a list of stores
+  + Choose a store
+  + See a list of products of that store
+  + Add a few products to the cart.
+  + Delete a product from the cart.
+  + Log out.
+  + Log back in as the same user.
+  + See that users past orders at a store.
+  + Run your test suite.
+  + Display your 4 projects.
+  + Print out your logging file.
 - I will cut you off at 4 minutes.
 - I will take up to a minute to ask you questions.
 - Grading is -10 for each of the above that you don't have.
