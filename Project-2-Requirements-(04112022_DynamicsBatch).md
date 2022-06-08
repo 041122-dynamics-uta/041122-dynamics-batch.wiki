@@ -13,7 +13,7 @@ You will build Power Apps Canvas Store Application. The products sold by your st
 
 ## Requirements
 
-- A customer should be able to resister and log in to the application with a username and password.
+- A customer should be able to register and log in to the application with a username and password.
 - A customer should be able to view a list of store locations.
 - A customer should be able to select one store location from the list.
 - A customer should be able to view available products to purchase at that store.
@@ -47,7 +47,7 @@ You will build Power Apps Canvas Store Application. The products sold by your st
   + See that users past orders at a store.
   + Run your test suite.
   + Display your 4 projects.
-  + Print out your logging file.
+  + Show all Admin Functionality
 - I will cut you off at 4 minutes.
 - I will take up to a minute to ask you questions.
-- Grading is -10 for each of the above that you don't have.
+- Grading is -5 for each of the above that you don't have.
