@@ -1,4 +1,4 @@
-# P1 - Store Application
+# P2 - Store Application
 
 You will build Power Apps Canvas Store Application. The products sold by your store are up to you; food, clothing, cars, toothbrushes, etc. The application will be built according to the requirements below.
 
